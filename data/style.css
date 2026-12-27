@@ -1,0 +1,14 @@
+ body {
+    background-color: bisque;
+}
+.output {
+    color: rgb(113, 228, 228);
+}
+#prompt-btn {
+    background-color: rgb(162, 199, 41);
+    color:red;
+    border: 7px solid black;
+} 
+ .new-btn {
+    background-color: blueviolet;
+} 

@@ -1,0 +1,1 @@
+Only prectice in difrent example im JavaScript!
