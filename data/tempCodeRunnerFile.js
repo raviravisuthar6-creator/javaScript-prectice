@@ -54,3 +54,48 @@ else if(marks>40){
 else{
     console.log("fail")
 }
+
+function sumPlus(a,b){
+    console.log("done")
+    return (1 + (a + b) / 2)
+}
+console.log(sumPlus(2,5));
+console.log(sumPlus(10,5));
+console.log(sumPlus(7,5));
+console.log(sumPlus(5,5));
+
+
+
+
+
+
+
+
+const sum = (y,z) =>{
+    return y+z
+}
+console.log(sum(2,4));
+
+
+
+
+
+const hello = () =>{
+    console.log("hey i am fine")
+}
+hello();
+
+
+
+
+
+
+
+let a11 = 1
+let b1 = 2
+let c1 = 3
+console.log("average or a and b" ,(a11 + b1)/2);
+
+console.log("average or a and b" ,(b1 + c1)/2);
+
+console.log("average or a and b" ,(c1 + a11)/2);
