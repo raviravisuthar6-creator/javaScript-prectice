@@ -139,174 +139,173 @@ switch (dayOfWeek) {
         console.log("Invalid day! Please enter a number between 1 and 7.");
 }
 
-// let eligibilityStatus;
+ let eligibilityStatus;
 
-// // if (creditScore >= 750 && annualIncome >= 80000) {
-// //     eligibilityStatus = "Eligible for premium loan rates.";
-// // } else if (creditScore >= 700 && annualIncome >= 50000) {
-// //     eligibilityStatus = "Eligible for standard loan rates.";
-// // } else if (creditScore >= 650 && annualIncome >= 40000) {
-// //     eligibilityStatus = "Eligible for subprime loan rates.";
-// // } else if (creditScore < 650) {
-// //     eligibilityStatus = "Not eligible due to low credit score.";
-// // // } else {
-// //     eligibilityStatus = "Not eligible due to insufficient income.";
-// // // }
+if (creditScore >= 750 && annualIncome >= 80000) {
+    eligibilityStatus = "Eligible for premium loan rates.";
+} else if (creditScore >= 700 && annualIncome >= 50000) {
+    eligibilityStatus = "Eligible for standard loan rates.";
+} else if (creditScore >= 650 && annualIncome >= 40000) {
+    eligibilityStatus = "Eligible for subprime loan rates.";
+} else if (creditScore < 650) {
+    eligibilityStatus = "Not eligible due to low credit score.";
+} else {
+    eligibilityStatus = "Not eligible due to insufficient income."; }
 
-// // // console.log(eligibilityStatus);
+ console.log(eligibilityStatus);
 
-// // function greet() {
-// //     console.log("hello ravindra")
-// // };
+function greet() {
+    console.log("hello ravindra")
+};
 
-// // greet();
+greet();
 
-// function greet(name){
-//     console.log("hello " +   name +".")
-// }
+function greet(name){
+    console.log("hello " +   name +".")
+}
 
-// // // greet("ravi");
-// // // greet("anil kumar ");
-// // // greet("kese ho");
+greet("ravi");
+greet("anil kumar ");
+greet("kese ho");
 
-// // function calCultsum(n1 ,n2){
-// //          return n1 + n2;
+function calCultsum(n1 ,n2){
+         return n1 + n2;
 
-// //  }
+ }
 
-// //  console.log(calCultsum(5,6));
+ console.log(calCultsum(5,6));
 
-// function ravi(name="gest"){
-//     console.log("hello" + name + "!")
-// }
-// ravi();
-// ravi("ravi");
+function ravi(name="gest"){
+    console.log("hello" + name + "!")
+}
+ravi();
+ravi("ravi");
 
-// function sum(num1 , num2){
-//     return num1 + num2
-// }
+function sum(num1 , num2){
+    return num1 + num2
+}
 
-// // function mystery(a, b = 3) {
-// //   return a * b;
-// // }
-// // console.log(mystery(4));
+function mystery(a, b = 3) {
+  return a * b;
+}
+console.log(mystery(4));
 
-// // const greetings = (name) => {
-// //   console.log("Hello, " + name + "!");
-// // };
+const greetings = (name) => {
+  console.log("Hello, " + name + "!");
+};
 
-// // greetings("ravindra");
+greetings("ravindra");
 
-// const calculateArea = (width, height) => {
-//   const area = width * height;
-//   return area;
-// };
+const calculateArea = (width, height) => {
+  const area = width * height;
+  return area;
+};
 
-// console.log(calculateArea(5, 5));
+console.log(calculateArea(5, 5));
 
-// let globalVar = "i am a ravindra";
+let globalVar = "i am a ravindra";
 
-// function GlobalVar() {
-//     console.log(globalVar);
-// }
+function GlobalVar() {
+    console.log(globalVar);
+}
 
-// GlobalVar();
+GlobalVar();
 
-// let ravi = "hey kese ho"
+let ravi = "hey kese ho"
 
-// function name() {
-//     console.log(ravi)
-// }
-// name();
+function name() {
+    console.log(ravi)
+}
+name();
 
-// let name ="ravindra kumar suthar"
+let name ="ravindra kumar suthar"
 
-// function newname(){
-//     console.log(name)
-// // }
+function newname(){
+    console.log(name)
+}
 
-// // newname();
-// // newname();
-// //
-// function name(){
-//     let massage = " hello kese ho"
-//     console.log(massage)
-// }
-// name();
-// name();
+newname();
+newname();
 
-// let fruits = ["apple", "banana","mango" , "orange"];
-// console.log(fruits[0]);
-// // console.log(fruits[3]);
-// // console.log(fruits[2]);
+function name(){
+    let massage = " hello kese ho"
+    console.log(massage)
+}
+name();
+name();
 
-// // console.log(fruits.length)
+let fruits = ["apple", "banana","mango" , "orange"];
+console.log(fruits[0]);
+console.log(fruits[3]);
+console.log(fruits[2]);
 
-// // let fruits = ["apple", "banana", "cherry"];
-// // fruits[3] = "mango";
-// // console.log(fruits);
+console.log(fruits.length)
 
-// const fruits = ["apple", "banana"];
-// const newLength = fruits.push("orange");
-// const new1 = fruits.push("mango");
-// console.log(newLength);
-// console.log(fruits);
-// console.log(new1)
+let fruits2 = ["apple", "banana", "cherry"];
+fruits[3] = "mango";
+console.log(fruits2);
 
-// const fruits = ["apple", "banana"];
-// const fruits1 = fruits.push("This", "will", "not", "work");
-// console.log(fruits1);
-// console.log(fruits)
+const fruits = ["apple", "banana"];
+const newLength1 = fruits.push("orange");
+const new43 = fruits.push("mango");
+console.log(newLength1);
+console.log(fruits);
+console.log(new43)
 
-// const fruits = ["apple","mango","banana"];
-// console.log(fruits)
-// const fruits1 = fruits.pop();
-// console.log(fruits1)
+const fruits = ["apple", "banana"];
+const fruits12 = fruits.push("This", "will", "not", "work");
+console.log(fruits12);
+console.log(fruits)
 
-// console.log(fruits)
+const fruits = ["apple","mango","banana"];
+console.log(fruits)
+const fruits1234 = fruits.pop();
+console.log(fruits1234)
 
-// let numbers = [2, 3];
-// let newLength = numbers.unshift(4);
-// console.log(numbers);
-// console.log(newLength);
+console.log(fruits)
 
-// let name = ["ravi","kamlesh"]
-// let new1 = name.unshift("harsh")
-// console.log(name);
-// console.log(new1);
+let numbers = [2, 3];
+let newLength = numbers.unshift(4);
+console.log(numbers);
+console.log(newLength);
 
-// let fruits = ["apple", "banana", "orange"];
+let name = ["ravi","kamlesh"]
+let new33 = name.unshift("harsh")
+console.log(name);
+console.log(new1);
 
-// let [first, third,second] = fruits;
+let fruits1 = ["apple", "banana", "orange"];
 
-// console.log(first);
-// console.log(second);
-// console.log(third);
+let [first, third,second] = fruits;
 
-// let numbers = [1, 2];
-// let [a, b, c = 3, d = 4] = numbers;
+console.log(first);
+console.log(second);
+console.log(third);
 
-// console.log(d);
-// console.log(a);
-// console.log(b);
-// console.log(c);
+let numbers1 = [1, 2];
+let [a, b, c = 3, d = 4] = numbers1;
 
-// let fruits = ["apple", "banana", "orange", "mango","banana", "kiwi"];
-// let [first, second, ...rest] = fruits;
+console.log(d);
+console.log(a);
+console.log(b);
+console.log(c);
 
-// console.log(first);  // "apple"
-// console.log(second); // "banana"
-// console.log(rest);
+let fruits11 = ["apple", "banana", "orange", "mango","banana", "kiwi"];
+let [first1, second1, ...rest] = fruits11;
 
-// let name ="RAVINDRA"
-// let new1 =name.split("");
-// console.log(new1)
+console.log(first1);  // "apple"
+console.log(second1); // "banana"
+console.log(rest);
 
-// let str = "coding";
-// let reversed = str.split("").reverse().join("");
-// console.log(reversed);
+let name ="RAVINDRA"
+let new4 =name.split("");
+console.log(new4)
 
-// let a = 50;
-// console.log(a);
-// a = "ravi";
-// console.log(a);
+let str = "coding";
+let reversed = str.split("").reverse().join("");
+console.log(reversed);
+
+let a5 = 50;
+console.log(a5);
+a = "ravi";
+console.log(a);
