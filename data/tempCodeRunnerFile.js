@@ -95,3 +95,9 @@ console.log(name[7]);
 let name1 = 'Ravi'
 console.log(name1.length)
 console.log(name1)
+
+let boy1 = "ravi"
+let boy2 = "paresh"
+
+let friends = `${boy1} is and  ${boy2} friends`
+console.log(friends)
