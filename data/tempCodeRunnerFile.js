@@ -123,3 +123,10 @@ let name4 = "  paresh  "
 console.log(name3.concat(" is friend ", name4))
 console.log(name4.trim())
 console.log(name4.trimStart())
+
+
+console.log("has\"".length)
+
+let nameNew = "RavindraSutharMalgav"
+console.log(nameNew.toLowerCase());
+console.log(nameNew.toUpperCase());
