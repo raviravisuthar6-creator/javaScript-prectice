@@ -104,3 +104,8 @@ console.log(friends);
 
 let frut = 'bana\'na'
 console.log(frut)
+
+let name3 = "ravindra\rkumar"
+console.log(name3.length)
+console.log(name.toUpperCase())
+console.log(name.toLowerCase())
