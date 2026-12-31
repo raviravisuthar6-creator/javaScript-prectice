@@ -101,3 +101,6 @@ let boy2 = "paresh"
 
 let friends = `${boy1} is and  ${boy2} friends`
 console.log(friends);
+
+let frut = 'bana\'na'
+console.log(frut)
